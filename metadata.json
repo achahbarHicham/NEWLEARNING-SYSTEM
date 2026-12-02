@@ -1,0 +1,6 @@
+{
+  "name": "SprintFlow — Project Milestone & Weekly Capacity Tracker",
+  "description": "Agile project management and weekly capacity workspace with 40-hour personal capacity tracking, task time estimation, milestone progress bars, and Hostinger MySQL database integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
